@@ -1,0 +1,11 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 3px;
+  padding-top: clamp(2rem, 0.286rem + 3.57vw, 3.5rem);
+}
+
+.header__logo {
+  padding-top: 3px;
+}

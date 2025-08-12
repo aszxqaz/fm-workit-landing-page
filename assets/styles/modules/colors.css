@@ -1,0 +1,41 @@
+:root {
+  --color-green: rgb(68, 255, 161);
+  --color-purple-900: rgb(36, 5, 62);
+  --color-neutral-500: rgb(88, 77, 98);
+  --color-purple-100: rgb(253, 250, 255);
+  --color-white: rgb(255, 255, 255);
+
+  --color-primary: var(--color-green);
+  --color-on-primary: var(--color-purple-900);
+  --color-dark: var(--color-purple-900);
+  --color-bg-dark: var(--color-purple-900);
+  --color-on-dark: var(--color-white);
+  --color-body: var(--color-purple-900);
+
+  --color-bg-light: var(--color-purple-100);
+
+  --color-transition: color 0.3s;
+  --color-bg-transition: background-color 0.3s;
+}
+
+body {
+  color: var(--color-body);
+}
+
+a {
+  transition: var(--color-transition);
+}
+
+.bg-dark {
+  background-color: var(--color-bg-dark);
+  color: var(--color-on-dark);
+
+  a:hover,
+  a:focus-visible {
+    color: var(--color-primary);
+  }
+}
+
+.bg-light {
+  background-color: var(--color-bg-light);
+}

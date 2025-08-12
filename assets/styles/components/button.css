@@ -1,0 +1,15 @@
+.button {
+  font-size: var(--font-size-label-rsp);
+  font-weight: var(--font-weight-bold);
+  background-color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  color: var(--color-on-primary);
+  padding: 0.75rem 2rem;
+  transition: var(--color-bg-transition), var(--color-transition);
+
+  &:hover,
+  &:focus-visible {
+    color: var(--color-primary);
+    background-color: transparent;
+  }
+}

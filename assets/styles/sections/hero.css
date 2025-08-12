@@ -1,0 +1,125 @@
+.hero__heading {
+  margin-top: 3.5rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.hero__cta {
+  margin-bottom: 4rem;
+
+  @media screen and (min-width: 48em) {
+    margin-bottom: clamp(2.5rem, -0.93rem + 7.143vw, 5.5rem);
+  }
+}
+
+.hero__picture {
+  --padding: clamp(1.25rem, -5.1rem + 27.12vw, 7.9rem);
+  --max-width: clamp(
+    20rem,
+    8.430343511450381rem + 49.36386768447837vw,
+    32.125rem
+  );
+
+  --translate-y: clamp(
+    6.5rem,
+    1.2519083969465647rem + 22.391857506361323vw,
+    12rem
+  );
+
+  position: absolute;
+  bottom: 0;
+  transform: translateY(var(--translate-y));
+  width: 100%;
+  margin-inline: auto;
+
+  max-width: min(100% - var(--padding) * 2, var(--max-width));
+
+  > img {
+    width: 100%;
+    height: auto;
+  }
+
+  @media screen and (min-width: 48em) {
+    --max-width: clamp(
+      32.125rem,
+      14.05357142857143rem + 37.648809523809526vw,
+      47.9375rem
+    );
+
+    --translate-y: clamp(
+      12rem,
+      9.071428571428571rem + 6.101190476190476vw,
+      14.5625rem
+    );
+  }
+}
+
+.hero-overlap {
+  --empty-row: clamp(5rem, 3.57rem + 6.1vw, 6.5rem);
+  --curve-row: clamp(1.5rem, -0.41rem + 8.14vw, 3.5rem);
+  --bottom-row: clamp(5rem, 1.66rem + 14.25vw, 8.5rem);
+
+  display: grid;
+  grid-template-rows: var(--empty-row) var(--curve-row) var(--bottom-row);
+  grid-template-columns: 1fr;
+
+  @media (min-width: 48em) {
+    --empty-row: clamp(6.5rem, -0.93rem + 15.476vw, 13rem);
+    --curve-row: clamp(3.5rem, 2.36rem + 2.3vw, 4.5rem);
+    --bottom-row: clamp(8.5rem, 6.714rem + 3.72vw, 10.0625rem);
+  }
+
+  > * {
+    grid-column: 1 / 2;
+  }
+}
+
+.hero-overlap__space {
+  width: 100%;
+  grid-row: 1 / 2;
+}
+
+.hero-overlap__curve {
+  z-index: 1;
+  width: 100%;
+  grid-row: 2 / 3;
+}
+
+.hero-overlap__picture {
+  grid-row: 1 / -1;
+  z-index: 2;
+
+  img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    margin-inline: auto;
+  }
+}
+
+.hero-overlap__bg-back {
+  z-index: 0;
+  background-color: var(--color-bg-light);
+  grid-row: 2 / 4;
+}
+
+.hero__decoration {
+  position: relative;
+  overflow-x: clip;
+
+  @media screen and (min-width: 48em) {
+    &::before {
+      content: url("../../images/bg-pattern-2.svg");
+      position: absolute;
+      right: clamp(-6rem, 7.14vw - 9.4rem, -3rem);
+      bottom: clamp(-5rem, 9.52vw - 9.6rem, -1rem);
+    }
+
+    &::after {
+      content: url("../../images/bg-pattern-1.svg");
+      position: absolute;
+      left: clamp(-14rem, 19.05vw - 23.14rem, -6rem);
+      top: clamp(0rem, -2.86rem + 5.95vw, 2.5rem);
+    }
+  }
+}

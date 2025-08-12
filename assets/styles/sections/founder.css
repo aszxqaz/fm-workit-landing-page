@@ -1,0 +1,67 @@
+.founder {
+  padding-top: 7rem;
+}
+
+.founder-grid {
+  max-width: 30rem;
+  margin-inline: auto;
+  display: grid;
+
+  @media screen and (min-width: 48em) {
+    grid-template-columns: 7fr 10fr;
+    max-width: unset;
+  }
+
+  @media screen and (min-width: 90em) {
+    grid-template-columns: 477fr 643fr;
+  }
+}
+
+.founder-photo {
+  padding-inline: 8.35%;
+}
+
+.founder-card {
+  margin-top: -14.33%;
+
+  padding: clamp(2rem, 1.046rem + 4.07vw, 3rem);
+  text-align: center;
+
+  display: grid;
+  justify-items: center;
+  row-gap: 2rem;
+
+  position: relative;
+
+  @media screen and (min-width: 48em) {
+    margin-top: 0;
+    margin-left: clamp(-6.5rem, 2.3vw - 7.714rem, -5.4375rem);
+    margin-top: 10.5rem;
+    text-align: start;
+    justify-items: flex-start;
+    padding: clamp(3rem, 1.857rem + 2.381vw, 4rem);
+  }
+
+  @media screen and (min-width: 48em) {
+    &::after {
+      content: url("../../images/bg-pattern-3.svg");
+      position: absolute;
+      right: clamp(1.5rem, -4.5rem + 12.5vw, 6.75rem);
+      bottom: clamp(-7.5rem, 7.14vw - 10.93rem, -4.5rem);
+    }
+  }
+
+  /* @media screen and (min-width: 90em) {
+    &::after {
+      right: 6.75rem;
+      bottom: -4.5rem;
+    }
+  } */
+}
+
+@media screen and (min-width: 48em) {
+  .founder-photo {
+    width: 100%;
+    padding-inline: 0;
+  }
+}

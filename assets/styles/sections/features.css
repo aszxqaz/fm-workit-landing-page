@@ -1,0 +1,19 @@
+.features__container {
+  padding-top: 2rem;
+  padding-bottom: clamp(2.75rem, 5.193rem + -5.09vw, 4rem);
+}
+
+@media screen and (min-width: 48em) {
+  .features__container {
+    padding-top: clamp(3.5rem, 1.214rem + 4.762vw, 5.5rem);
+    padding-bottom: clamp(2.75rem, -4.39rem + 14.88vw, 9rem);
+  }
+}
+
+.features__bg {
+  background-color: var(--color-bg-light);
+}
+
+.features__curve {
+  height: clamp(1.5rem, -1.36rem + 12.214vw, 4.5rem);
+}

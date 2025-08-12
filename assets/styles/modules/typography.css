@@ -1,0 +1,83 @@
+@font-face {
+  font-family: "Fraunces";
+  src: url("../../fonts/Fraunces/Fraunces-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../../fonts/Manrope/Manrope-Regular.woff2") format("woff2");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../../fonts/Manrope/Manrope-Bold.woff2") format("woff2");
+  font-weight: 700;
+}
+
+:root {
+  --font-family-heading: "Fraunces", serif;
+  --font-family-body: "Manrope", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-size-heading-1-rsp: clamp(3rem, 2.28rem + 3.05vw, 3.75rem);
+  --font-size-heading-2-rsp: clamp(2rem, 1.046rem + 4.07vw, 3rem);
+  --font-size-heading-3-rsp: clamp(1.5rem, 1.26rem + 1.02vw, 1.75rem);
+  --font-size-heading-4-rsp: clamp(1.25rem, 0.96rem + 0.595vw, 1.5rem);
+  --font-size-body-rsp: clamp(1rem, 0.857rem + 0.297vw, 1.125rem);
+  --font-size-label-rsp: clamp(1rem, 0.88rem + 0.509vw, 1.125rem);
+  --font-size-label: 1.125rem;
+
+  --line-height-body: 1.8;
+  --line-height-heading-1: 1;
+  --line-height-heading-2: 1.2;
+
+  @media screen and (min-width: 48em) {
+    --font-size-heading-1-rsp: clamp(3.75rem, 2.32rem + 2.976vw, 5rem);
+    --font-size-heading-2-rsp: clamp(3rem, 2.43rem + 1.19vw, 3.5rem);
+    --font-size-heading-3-rsp: clamp(1.75rem, 1.46rem + 0.595vw, 2rem);
+  }
+}
+
+body {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body-rsp);
+  line-height: var(--line-height-body);
+}
+
+.heading {
+  font-family: var(--font-family-heading);
+  font-weight: var(--font-weight-semibold);
+}
+
+.heading--1 {
+  font-size: var(--font-size-heading-1-rsp);
+  line-height: var(--line-height-heading-1);
+}
+
+.heading--2 {
+  font-size: var(--font-size-heading-2-rsp);
+  line-height: var(--line-height-heading-2);
+}
+
+.heading--3 {
+  font-size: var(--font-size-heading-3-rsp);
+  line-height: var(--line-height-heading-2);
+}
+
+.heading--4 {
+  font-size: var(--font-size-heading-4-rsp);
+  line-height: var(--line-height-heading-2);
+}
+
+.label {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-label);
+}
+
+.label--rsp {
+  font-size: var(--font-size-label-rsp);
+}

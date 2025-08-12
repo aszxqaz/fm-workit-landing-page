@@ -1,0 +1,29 @@
+.footer {
+  display: grid;
+  justify-items: center;
+  padding-block: clamp(5rem, 2.7rem + 4.76vw, 7rem);
+}
+
+.footer__logo {
+  margin-bottom: 3.5rem;
+}
+
+.footer__socials {
+  display: flex;
+  column-gap: 1.75rem;
+  align-items: center;
+}
+
+.footer__social-link {
+  color: var(--color-neutral-500);
+
+  &:hover,
+  &:focus-visible {
+    color: var(--color-dark);
+  }
+}
+
+.footer__social-logo {
+  width: 1.25rem;
+  height: 1.25rem;
+}
